@@ -77,16 +77,11 @@ export default function Main({start}:{start:number}){
    if(lock.current)return
    lock.current=true;setBusy(true)
    try{
-    const result=await fetchReports()
-    setPayload(prev=>{
-      // Retain results from a temporarily unavailable source in this open tab.
-      if(!prev || result.police&&result.traffic)return result
-      const keep=prev.reports.filter(r=>(!result.police&&r.source==='Poliisi'||!result.traffic&&r.source==='Fintraffic')&&!result.reports.some(e=>e.id===r.id))
-      return {...result,reports:ordered([...result.reports,...keep])}
-    })
+    const result=await fetchReports(manual)
+    setPayload(result)
     if(result.police||result.traffic)setLastOk(result.asOf)
     setFailed(false)
-    if(manual)flash(result.police&&result.traffic?'Tiedotteet tarkistettu':result.police||result.traffic?'Vain toinen lähde vastasi':'Tiedotteiden haku epäonnistui')
+    if(manual)flash(result.police&&result.traffic?'Poliisi klo '+clock(result.policeAt!)+' · Fintraffic klo '+clock(result.trafficAt!):result.police?'Fintrafficin päivitys viivästyy':result.traffic?'Poliisin päivitys viivästyy':'Kummastakaan lähteestä ei ole tuoreita tietoja')
    }catch{setFailed(true);if(manual)flash('Tiedotteita ei voitu päivittää')}
    finally{lock.current=false;setBusy(false);setNow(Date.now())}
  },[flash])
@@ -122,7 +117,7 @@ export default function Main({start}:{start:number}){
  const down=failed||!!payload&&!payload.police&&!payload.traffic
  const partial=!!payload&&!down&&(!payload.police||!payload.traffic)
  const stamp=payload?clock(payload.policeAt||payload.asOf):''
- const status=busy?'Päivitetään…':down?'Ei yhteyttä':partial?'Osittain päivitetty':'Tiedot klo '+stamp
+ const status=busy?'Päivitetään…':down?(failed?'Ei yhteyttä':'Tiedot vanhentuneet'):partial?'Osittain päivitetty':'Tiedot klo '+stamp
  const timeRange=(d:number)=>{setDays(d);setGroup([]);setSelected(null);setMenu('');setSheet('normal')}
  function clearDetail(){setSelected(null);setGroup([]);hover('')}
  function resetScope(){geoToken.current++;setLocating(false);setCity(null);setNear(null);setTerm('');setInMap(false);clearDetail();setMenu('')}

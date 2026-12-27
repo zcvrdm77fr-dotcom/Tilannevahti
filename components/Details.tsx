@@ -57,10 +57,10 @@ export function About({payload,close,failed}:{payload:Payload|null;close:()=>voi
     <div className="status-list">
      {([['Poliisi','https://poliisi.fi/rss-syotteet',payload?.police],['Fintraffic / Digitraffic','https://www.digitraffic.fi/tieliikenne/',payload?.traffic]] as const).map(([name,url,ok])=><div key={name}>
        <a target="_blank" rel="noopener noreferrer" href={url}>{name}</a>
-       <span className={ok&&!failed?'good':''}>{failed?'Haku epäonnistui':!payload?'Tarkistetaan':ok?'Haettu '+clock((name==='Poliisi'?payload.policeAt:payload.trafficAt)||payload.asOf):'Ei tuoretta tietoa'}</span>
+       <span className={ok&&!failed?'good':''}>{failed?'Haku epäonnistui':!payload?'Tarkistetaan':ok?'Haettu '+clock((name==='Poliisi'?payload.policeAt:payload.trafficAt)||payload.asOf) :(name==='Poliisi'?payload.policeAt:payload.trafficAt)?'Viimeksi '+fullDate((name==='Poliisi'?payload.policeAt:payload.trafficAt)!)+' klo '+clock((name==='Poliisi'?payload.policeAt:payload.trafficAt)!):'Ei tuoretta tietoa'}</span>
      </div>)}
     </div>
-    <p>Avoin sivu tarkistaa uudet tiedot viiden minuutin välein. GitHub Actions hakee tiedotteita noin 15 minuutin välein. Muuttumaton aineisto päivätään uudelleen tunnin välein. Päivityksissä voi esiintyä viiveitä. Poliisin uusimmista julkaisuista näytetään ne, joiden aihe ja kunta tunnistuvat otsikosta. Luokittelu on automaattinen ja voi erehtyä. Fintrafficilta haetaan voimassa olevat liikennetiedotteet.</p>
+    <p>Avoin sivu tarkistaa uudet tiedot viiden minuutin välein. Tiedotteiden haku on ajastettu 10 minuutin välein. GitHubin ajastus voi viivästyä. Päivityspainike tarkistaa uusimman julkaistun poliisiaineiston ja hakee liikennetiedot suoraan Fintrafficilta. Poliisin uusimmista julkaisuista näytetään ne, joiden aihe ja kunta tunnistuvat otsikosta. Luokittelu on automaattinen ja voi erehtyä. Fintrafficilta haetaan voimassa olevat liikennetiedotteet.</p>
     <p>Mukana on myös lähteistä koottuja yhteenvetoja ja vanhempia droonitapauksia. Aika on tiedotteen julkaisu- tai päivitysaika Suomen ajassa. Samasta tilanteesta voi olla useampi tiedote. Tarkista tiedot aina lähteestä.</p>
     <h3><MapPin size={18}/>Sijainnin tarkkuus</h3>
     <p>Poliisin tiedotteet sijoitetaan kunnan keskustaan. Liikennetiedote voi koskea pistettä, tieosuutta tai laajaa aluetta. Numero merkin vieressä kertoo ryhmän tapahtumien määrän. Droonin kuvake tarkoittaa drooniin liittyvää tiedotetta. Tutkan kuvake merkitsee muuta ilmatilatapausta.</p>

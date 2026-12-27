@@ -53,3 +53,45 @@ test('Kaikki 240 paikallista karttaruutua ovat luettavissa',()=>{
   assert(paths.some(lines=>lines.length))
  }
 })
+
+test('Päivitys ohittaa vanhan välimuistin ja hakee Fintrafficin erikseen',async t=>{
+ const old=new Date(Date.now()-4*3600000).toISOString()
+ const recent=new Date().toISOString()
+ const snapshot={police:true,traffic:true,policeAt:old,trafficAt:old,asOf:old,reports:[]}
+ let calls=0
+ t.mock.method(globalThis,'fetch',async url=>{
+   if(url.includes('digitraffic.fi')){calls++;return Response.json({features:[]})}
+   if(url.includes('api.github.com'))return Response.json({...snapshot,policeAt:recent,asOf:recent})
+   return Response.json(snapshot)
+ })
+ const {fetchReports}=await import('../lib/client.ts?manual')
+ const r=await fetchReports(true)
+ assert.equal(r.policeAt,recent)
+ assert.equal(r.police,true)
+ assert.equal(r.traffic,true)
+ assert.equal(calls,1)
+})
+test('Fintraffic toimii myös GitHubin ja paikallisen kopion häiriössä',async t=>{
+ t.mock.method(globalThis,'fetch',async url=>{
+   if(url.includes('digitraffic.fi'))return Response.json({features:[]})
+   throw Error('offline')
+ })
+ const {fetchReports}=await import('../lib/client.ts?outage')
+ const r=await fetchReports()
+ assert.equal(r.police,false)
+ assert.equal(r.traffic,true)
+ assert.equal(r.policeAt,undefined)
+})
+test('Vanhentunutta aineistoa ei ilmoiteta tuoreeksi',async t=>{
+ const old=new Date(Date.now()-4*3600000).toISOString()
+ const reports=getJSON('public/current.json').reports
+ t.mock.method(globalThis,'fetch',async url=>{
+   if(url.includes('digitraffic.fi'))throw Error('offline')
+   return Response.json({police:true,traffic:true,policeAt:old,trafficAt:old,asOf:old,reports})
+ })
+ const {fetchReports}=await import('../lib/client.ts?expired')
+ const r=await fetchReports(true)
+ assert.equal(r.police,false)
+ assert.equal(r.traffic,false)
+ assert(!r.reports.some(r=>r.source==='Fintraffic'))
+})

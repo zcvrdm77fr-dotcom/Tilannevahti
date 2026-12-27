@@ -10,7 +10,7 @@ Palvelu on epävirallinen. Kaikkia tilanteita ei julkaista verkossa. Poliisin ti
 
 - `main` sisältää lähdekoodin, kartta-aineiston ja testit.
 - `gh-pages` sisältää valmiin sivuston. GitHub Pages julkaisee sen haaran juuresta.
-- `data/current.json` tarkoittaa data-haaran juuressa olevaa tiedotetiedostoa. GitHub Actions hakee päivitykset 15 minuutin välein ja tallentaa muuttuneet tiedot. Jos tiedot pysyvät samoina, aikaleima päivitetään noin tunnin välein. Ajastetut ajot voivat viivästyä.
+- `data/current.json` tarkoittaa data-haaran juuressa olevaa tiedotetiedostoa. GitHub Actions on ajastettu 10 minuutin välein. Jokainen onnistunut lähde saa oman tarkistusajan. Epäonnistunutta hakua yritetään uudelleen kahdesti. Ajastetut ajot voivat viivästyä.
 - Sivusto tarkistaa julkaistut tiedot viiden minuutin välein ollessaan avoinna. Fintrafficin ajantasaiset liikennetiedotteet voi hakea myös suoraan selaimesta. Jos aineisto vanhenee tai haku epäonnistuu, sivulla näkyy ilmoitus. Ensimmäinen aineisto sisältyy julkaisuun yhteyskatkojen varalta.
 
 ## Kehitys
