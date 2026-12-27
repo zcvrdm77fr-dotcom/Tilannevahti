@@ -1,12 +1,13 @@
 name: Päivitä Tilannevahdin tiedotteet
 on:
   schedule:
-    - cron: '7,22,37,52 * * * *'
+    - cron: '3,13,23,33,43,53 * * * *'
   workflow_dispatch:
   push:
     branches: [main]
     paths:
       - scripts/refresh.mjs
+      - .github/workflows/tiedotteet.yml
       - lib/feeds.ts
       - lib/places.json
       - lib/reports.json

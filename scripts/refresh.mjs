@@ -11,9 +11,17 @@ async function get(url,timeout=20000){
   if(!res.ok)throw Error(new URL(url).hostname+' HTTP '+res.status)
   return res
 }
+async function retry(read){
+ for(let attempt=0;;attempt++){
+  try{return await read()}catch(err){
+   if(attempt===2)throw err
+   await new Promise(resolve=>setTimeout(resolve,3000*(attempt+1)))
+  }
+ }
+}
 const [p,t]=await Promise.allSettled([
- get(POLICE).then(r=>r.text()).then(xml=>parsePolice(xml,Date.now())),
- get(TRAFFIC).then(r=>r.json()).then(data=>parseTraffic(data,Date.now()))
+ retry(()=>get(POLICE).then(r=>r.text()).then(xml=>parsePolice(xml,Date.now()))),
+ retry(()=>get(TRAFFIC).then(r=>r.json()).then(data=>parseTraffic(data,Date.now())))
 ])
 const police=p.status==='fulfilled',traffic=t.status==='fulfilled'
 if(!police)console.warn('Poliisi',p.reason.message)
@@ -41,9 +49,6 @@ if(reports.some(r=>!Number.isFinite(Date.parse(r.time))||!Number.isFinite(r.lat)
 if(new Set(reports.map(r=>r.id)).size!==reports.length)throw Error('Tapahtumien tunnisteet eivät ole yksilöllisiä')
 const next={police,traffic,asOf:time,policeAt:police?time:old.policeAt,trafficAt:traffic?time:old.trafficAt,reports}
 console.log('Poliisi:',ps.length,'Fintraffic:',ts.length,'Yhteensä arkisto mukaan lukien:',reports.length)
-if(old.police===police&&old.traffic===traffic&&JSON.stringify(reports)===JSON.stringify(last)&&Date.now()-Date.parse(old.asOf)<3600000){
- console.log('Ei muutoksia.')
-}else{
- await writeFile(path+'.tmp',JSON.stringify(next,null,1)+'\n')
- await rename(path+'.tmp',path)
-}
+// Record every successful check, even when the reports have not changed.
+await writeFile(path+'.tmp',JSON.stringify(next,null,1)+'\n')
+await rename(path+'.tmp',path)
