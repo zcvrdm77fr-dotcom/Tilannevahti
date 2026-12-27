@@ -1,10 +1,24 @@
 {
  "police": true,
  "traffic": true,
- "asOf": "2026-12-27T17:54:49.718Z",
- "policeAt": "2026-12-27T17:54:49.718Z",
- "trafficAt": "2026-12-27T17:54:49.718Z",
+ "asOf": "2026-12-27T18:00:32.339Z",
+ "policeAt": "2026-12-27T18:00:32.339Z",
+ "trafficAt": "2026-12-27T18:00:32.339Z",
  "reports": [
+  {
+   "id": "t-GUID50475185",
+   "type": "danger",
+   "title": "Huono ajokeli",
+   "city": "Maan pohjoisosa",
+   "lat": 67.52163695916462,
+   "lng": 25.523011614599472,
+   "body": "Maan pohjoisosa\nAjokeli on paikoin huono lumisten, sohjoisten ja liukkaiden teiden vuoksi",
+   "accuracy": "area",
+   "time": "2026-12-27T17:56:17.982Z",
+   "end": "2026-12-27T22:00:00.000Z",
+   "source": "Fintraffic",
+   "url": "https://liikennetilanne.fintraffic.fi/"
+  },
   {
    "id": "fi-20261227-havukkamaki",
    "city": "Pyhäjärvi",
@@ -18,20 +32,6 @@
    "time": "2026-12-27T17:49:00Z",
    "accuracy": "city",
    "drone": false
-  },
-  {
-   "id": "t-GUID50475185",
-   "type": "danger",
-   "title": "Huono ajokeli",
-   "city": "Maan pohjoisosa",
-   "lat": 67.52163695916462,
-   "lng": 25.523011614599472,
-   "body": "Maan pohjoisosa\nAjokeli on paikoin huono lumisten, sohjoisten ja liukkaiden teiden vuoksi",
-   "accuracy": "area",
-   "time": "2026-12-27T15:45:55.743Z",
-   "end": "2026-12-27T18:00:00.000Z",
-   "source": "Fintraffic",
-   "url": "https://liikennetilanne.fintraffic.fi/"
   },
   {
    "id": "fi-0-Ilmajoki",
