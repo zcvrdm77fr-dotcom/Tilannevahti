@@ -1,10 +1,24 @@
 {
  "police": true,
  "traffic": true,
- "asOf": "2026-12-27T17:54:49.718Z",
- "policeAt": "2026-12-27T17:54:49.718Z",
- "trafficAt": "2026-12-27T17:54:49.718Z",
+ "asOf": "2026-12-27T21:19:42.148Z",
+ "policeAt": "2026-12-27T21:19:42.148Z",
+ "trafficAt": "2026-12-27T21:19:42.148Z",
  "reports": [
+  {
+   "id": "t-GUID50475185",
+   "type": "danger",
+   "title": "Huono ajokeli",
+   "city": "Maan pohjoisosa",
+   "lat": 67.52163695916462,
+   "lng": 25.523011614599472,
+   "body": "Maan pohjoisosa\nAjokeli on paikoin huono lumisten, sohjoisten ja liukkaiden teiden vuoksi",
+   "accuracy": "area",
+   "time": "2026-12-27T17:56:17.982Z",
+   "end": "2026-12-27T22:00:00.000Z",
+   "source": "Fintraffic",
+   "url": "https://liikennetilanne.fintraffic.fi/"
+  },
   {
    "id": "fi-20261227-havukkamaki",
    "city": "Pyhäjärvi",
@@ -18,20 +32,6 @@
    "time": "2026-12-27T17:49:00Z",
    "accuracy": "city",
    "drone": false
-  },
-  {
-   "id": "t-GUID50475185",
-   "type": "danger",
-   "title": "Huono ajokeli",
-   "city": "Maan pohjoisosa",
-   "lat": 67.52163695916462,
-   "lng": 25.523011614599472,
-   "body": "Maan pohjoisosa\nAjokeli on paikoin huono lumisten, sohjoisten ja liukkaiden teiden vuoksi",
-   "accuracy": "area",
-   "time": "2026-12-27T15:45:55.743Z",
-   "end": "2026-12-27T18:00:00.000Z",
-   "source": "Fintraffic",
-   "url": "https://liikennetilanne.fintraffic.fi/"
   },
   {
    "id": "fi-0-Ilmajoki",
@@ -631,7 +631,7 @@
    "source": "Poliisi",
    "url": "https://poliisi.fi/-/poliisin-etsintatehtava-porissa-on-ohi",
    "time": "2026-12-18T12:50:00.000Z",
-   "body": "",
+   "body": "Lounais-Suomen poliisi sai iltapäivällä ennen yhtä ilmoituksen Porin kaupunginsairaalassa uhkaavasti käyttäytyvästä henkilöstä.",
    "accuracy": "city",
    "drone": false
   },
@@ -645,7 +645,7 @@
    "source": "Poliisi",
    "url": "https://poliisi.fi/-/poliisi-pyytaa-silminnakijahavaintoja-suojatieonnettomuudesta-turussa",
    "time": "2026-12-18T11:13:00.000Z",
-   "body": "",
+   "body": "Lounais-Suomen poliisi tutkii maanantaina Turun keskustassa tapahtunutta liikenneonnettomuutta, jossa autoilija törmäsi jalankulkujaan suojatiellä.",
    "accuracy": "city",
    "drone": false
   },
@@ -659,7 +659,7 @@
    "source": "Poliisi",
    "url": "https://poliisi.fi/-/keskusrikospoliisin-esitutkinta-helsingin-kaupungin-tietosuojarikosasiassa-on-valmistunut",
    "time": "2026-12-18T11:07:00.000Z",
-   "body": "",
+   "body": "Keskusrikospoliisi epäilee yhdeksää henkilöä tietosuojarikoksesta ja heistä kuutta henkilöä lisäksi virkavelvollisuuden rikkomisesta liittyen keväällä 2024 tapahtuneeseen tietomurtoon.",
    "accuracy": "city",
    "drone": false
   },
@@ -673,7 +673,7 @@
    "source": "Poliisi",
    "url": "https://poliisi.fi/-/vakava-onnettomuus-hattulassa",
    "time": "2026-12-18T09:59:00.000Z",
-   "body": "",
+   "body": "Poliisi tutkii Parolan yhteiskoululla tapahtunutta onnettomuutta Hattulassa.",
    "accuracy": "city",
    "drone": false
   },
@@ -687,7 +687,7 @@
    "source": "Poliisi",
    "url": "https://poliisi.fi/-/poliisi-otti-nopeasti-kiinni-torkean-ryoston-yrityksesta-epaillyn-miehen-vaasassa",
    "time": "2026-12-17T14:25:00.000Z",
-   "body": "",
+   "body": "Pohjanmaan poliisilaitos sai torstaina 17.12.2026 noin kello 15.20 hätäkeskuksen kautta tehtävän uhkaavasti käyttäytyvästä miehestä, jonka epäiltiin yrittäneen ryöstää kauppaa Vaasan Gerbyssä.",
    "accuracy": "city",
    "drone": false
   },
@@ -715,7 +715,7 @@
    "source": "Poliisi",
    "url": "https://poliisi.fi/-/kaksi-liikenneonnettomuutta-turun-aamuliikenteessa-keli-vaatii-nyt-erityista-varovaisuutta",
    "time": "2026-12-17T06:37:00.000Z",
-   "body": "",
+   "body": "Turun aamuliikenteessä on tapahtunut kaksi lieviin henkilövahinkoihin johtanutta onnettomuutta.",
    "accuracy": "city",
    "drone": false
   },
@@ -729,7 +729,7 @@
    "source": "Poliisi",
    "url": "https://poliisi.fi/-/liikenneonnettomuus-tyrnavalla-1",
    "time": "2026-12-17T03:00:00.000Z",
-   "body": "",
+   "body": "Osallisina olivat traileria vetänyt pakettiauto ja kuorma-auto.",
    "accuracy": "city",
    "drone": false
   },
@@ -743,7 +743,7 @@
    "source": "Poliisi",
    "url": "https://poliisi.fi/-/huumekuskeja-kuusamossa",
    "time": "2026-12-16T17:28:00.000Z",
-   "body": "",
+   "body": "Huumausaineen vaikutuksen alaisena autoilleita kuljettajia jäi keskiviikkona kiinni Kuusamossa kolme kappaletta.",
    "accuracy": "city",
    "drone": false
   },
