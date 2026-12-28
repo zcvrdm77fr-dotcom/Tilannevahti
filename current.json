@@ -1,10 +1,38 @@
 {
  "police": true,
  "traffic": true,
- "asOf": "2026-12-28T01:25:34.301Z",
- "policeAt": "2026-12-28T01:25:34.301Z",
- "trafficAt": "2026-12-28T01:25:34.301Z",
+ "asOf": "2026-12-28T08:45:18.629Z",
+ "policeAt": "2026-12-28T08:45:18.629Z",
+ "trafficAt": "2026-12-28T08:45:18.629Z",
  "reports": [
+  {
+   "id": "p-liikenneturvallisuutta-vaarantava-teko-johti-vakavaan-loukkaantumiseen-savonlinnassa-aamuyolla",
+   "title": "Liikenneturvallisuutta vaarantava teko johti vakavaan loukkaantumiseen Savonlinnassa aamuyöllä",
+   "city": "Savonlinna",
+   "lat": 61.8699,
+   "lng": 28.88,
+   "type": "danger",
+   "source": "Poliisi",
+   "url": "https://poliisi.fi/-/liikenneturvallisuutta-vaarantava-teko-johti-vakavaan-loukkaantumiseen-savonlinnassa-aamuyolla",
+   "time": "2026-12-28T08:15:00.000Z",
+   "body": "",
+   "accuracy": "city",
+   "drone": false
+  },
+  {
+   "id": "p-oulussa-vahingonteko-ja-varkauden-yritys",
+   "title": "Oulussa vahingonteko ja varkauden yritys",
+   "city": "Oulu",
+   "lat": 65.0124,
+   "lng": 25.4682,
+   "type": "crime",
+   "source": "Poliisi",
+   "url": "https://poliisi.fi/-/oulussa-vahingonteko-ja-varkauden-yritys",
+   "time": "2026-12-28T02:42:00.000Z",
+   "body": "",
+   "accuracy": "city",
+   "drone": false
+  },
   {
    "id": "fi-20261227-havukkamaki",
    "city": "Pyhäjärvi",
