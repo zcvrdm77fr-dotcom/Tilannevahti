@@ -1,24 +1,10 @@
 {
  "police": true,
  "traffic": true,
- "asOf": "2026-12-27T21:20:11.851Z",
- "policeAt": "2026-12-27T21:20:11.851Z",
- "trafficAt": "2026-12-27T21:20:11.851Z",
+ "asOf": "2026-12-28T01:25:34.301Z",
+ "policeAt": "2026-12-28T01:25:34.301Z",
+ "trafficAt": "2026-12-28T01:25:34.301Z",
  "reports": [
-  {
-   "id": "t-GUID50475185",
-   "type": "danger",
-   "title": "Huono ajokeli",
-   "city": "Maan pohjoisosa",
-   "lat": 67.52163695916462,
-   "lng": 25.523011614599472,
-   "body": "Maan pohjoisosa\nAjokeli on paikoin huono lumisten, sohjoisten ja liukkaiden teiden vuoksi",
-   "accuracy": "area",
-   "time": "2026-12-27T17:56:17.982Z",
-   "end": "2026-12-27T22:00:00.000Z",
-   "source": "Fintraffic",
-   "url": "https://liikennetilanne.fintraffic.fi/"
-  },
   {
    "id": "fi-20261227-havukkamaki",
    "city": "Pyhäjärvi",
