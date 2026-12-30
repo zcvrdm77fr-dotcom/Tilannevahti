@@ -1,10 +1,23 @@
 {
  "police": true,
  "traffic": true,
- "asOf": "2026-12-29T22:58:38.860Z",
- "policeAt": "2026-12-29T22:58:38.860Z",
- "trafficAt": "2026-12-29T22:58:38.860Z",
+ "asOf": "2026-12-30T03:26:12.398Z",
+ "policeAt": "2026-12-30T03:26:12.398Z",
+ "trafficAt": "2026-12-30T03:26:12.398Z",
  "reports": [
+  {
+   "id": "t-GUID50475252",
+   "type": "traffic",
+   "title": "Raskaan ajoneuvon nostotyö",
+   "city": "Juva",
+   "lat": 61.960634,
+   "lng": 28.237864,
+   "body": "Tie 14 välillä Juva - Savonlinna.\nTarkempi paikka: Välillä Ronkala, Juva - Kolkonpää, Rantasalmi.\nLiikenne pysäytetään ajoittain",
+   "accuracy": "road",
+   "time": "2026-12-30T00:30:50.125Z",
+   "source": "Fintraffic",
+   "url": "https://liikennetilanne.fintraffic.fi/"
+  },
   {
    "id": "t-GUID50475245",
    "type": "traffic",
