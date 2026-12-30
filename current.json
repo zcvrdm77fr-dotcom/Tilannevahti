@@ -1,24 +1,10 @@
 {
  "police": true,
  "traffic": true,
- "asOf": "2026-12-30T18:27:33.776Z",
- "policeAt": "2026-12-30T18:27:33.776Z",
- "trafficAt": "2026-12-30T18:27:33.776Z",
+ "asOf": "2026-12-30T23:56:00.884Z",
+ "policeAt": "2026-12-30T23:56:00.884Z",
+ "trafficAt": "2026-12-30T23:56:00.884Z",
  "reports": [
-  {
-   "id": "t-GUID50475278",
-   "type": "traffic",
-   "title": "Onnettomuus",
-   "city": "Joensuu",
-   "lat": 62.616748,
-   "lng": 29.766515,
-   "body": "Tie 9 välillä Kuopio - Joensuu, Joensuu.\nTarkempi paikka: Välillä Tulliportinkatu - Käpykankaan liittymä.",
-   "accuracy": "road",
-   "time": "2026-12-30T18:24:40.154Z",
-   "end": "2026-12-30T18:54:40.158Z",
-   "source": "Fintraffic",
-   "url": "https://liikennetilanne.fintraffic.fi/"
-  },
   {
    "id": "p-epailty-vakivaltarikos-tampereella",
    "title": "Epäilty väkivaltarikos Tampereella",
