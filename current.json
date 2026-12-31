@@ -1,9 +1,9 @@
 {
  "police": true,
  "traffic": true,
- "asOf": "2026-12-30T23:56:00.884Z",
- "policeAt": "2026-12-30T23:56:00.884Z",
- "trafficAt": "2026-12-30T23:56:00.884Z",
+ "asOf": "2026-12-31T05:59:13.745Z",
+ "policeAt": "2026-12-31T05:59:13.745Z",
+ "trafficAt": "2026-12-31T05:59:13.745Z",
  "reports": [
   {
    "id": "p-epailty-vakivaltarikos-tampereella",
@@ -841,20 +841,6 @@
    "source": "Poliisi",
    "url": "https://poliisi.fi/-/keskusrikospoliisin-esitutkinta-helsingin-kaupungin-tietosuojarikosasiassa-on-valmistunut",
    "time": "2026-12-18T11:07:00.000Z",
-   "body": "",
-   "accuracy": "city",
-   "drone": false
-  },
-  {
-   "id": "p-vakava-onnettomuus-hattulassa",
-   "title": "Vakava onnettomuus Hattulassa",
-   "city": "Hattula",
-   "lat": 61.0462,
-   "lng": 24.3546,
-   "type": "danger",
-   "source": "Poliisi",
-   "url": "https://poliisi.fi/-/vakava-onnettomuus-hattulassa",
-   "time": "2026-12-18T09:59:00.000Z",
    "body": "",
    "accuracy": "city",
    "drone": false
