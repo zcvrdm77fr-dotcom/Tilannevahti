@@ -1,9 +1,9 @@
 {
  "police": true,
  "traffic": true,
- "asOf": "2027-01-01T17:16:04.172Z",
- "policeAt": "2027-01-01T17:16:04.172Z",
- "trafficAt": "2027-01-01T17:16:04.172Z",
+ "asOf": "2027-01-01T22:49:14.025Z",
+ "policeAt": "2027-01-01T22:49:14.025Z",
+ "trafficAt": "2027-01-01T22:49:14.025Z",
  "reports": [
   {
    "id": "p-hameen-poliisi-pyytaa-yleisolta-havaintoja-forssan-tulipaloon-liityen",
