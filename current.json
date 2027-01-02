@@ -1,10 +1,37 @@
 {
  "police": true,
  "traffic": true,
- "asOf": "2027-01-02T02:57:48.110Z",
- "policeAt": "2027-01-02T02:57:48.110Z",
- "trafficAt": "2027-01-02T02:57:48.110Z",
+ "asOf": "2027-01-02T10:09:01.706Z",
+ "policeAt": "2027-01-02T10:09:01.706Z",
+ "trafficAt": "2027-01-02T10:09:01.706Z",
  "reports": [
+  {
+   "id": "t-GUID50475331",
+   "type": "traffic",
+   "title": "Onnettomuus",
+   "city": "Hollola",
+   "lat": 61.02861,
+   "lng": 25.101338,
+   "body": "Tie 12 välillä Tampere - Lahti, Hollola.\nTarkempi paikka: Paikasta Ojastenmäki, vaikutusalue 1,5 km, suuntaan Kirkkokallio.\nOnnettomuuspaikan pelastus- ja raivaustyöt käynnissä\nLiikenne ohjataan vuorotellen tapahtumapaikan ohi",
+   "accuracy": "road",
+   "time": "2027-01-02T10:05:56.206Z",
+   "source": "Fintraffic",
+   "url": "https://liikennetilanne.fintraffic.fi/"
+  },
+  {
+   "id": "t-GUID50475332",
+   "type": "traffic",
+   "title": "Onnettomuus",
+   "city": "Vaala",
+   "lat": 64.550958,
+   "lng": 27.128343,
+   "body": "Tie 22 välillä Oulu - Kajaani, Vaala.\nTarkempi paikka: Välillä Jylhänniemen itäinen tienhaara - Jaalanka.",
+   "accuracy": "road",
+   "time": "2027-01-02T10:00:49.808Z",
+   "end": "2027-01-02T10:30:49.813Z",
+   "source": "Fintraffic",
+   "url": "https://liikennetilanne.fintraffic.fi/"
+  },
   {
    "id": "p-hameen-poliisi-pyytaa-yleisolta-havaintoja-forssan-tulipaloon-liityen",
    "title": "Hämeen poliisi pyytää yleisöltä havaintoja Forssan tulipaloon liityen",
