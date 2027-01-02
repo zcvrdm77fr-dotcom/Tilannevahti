@@ -1,9 +1,9 @@
 {
  "police": true,
  "traffic": true,
- "asOf": "2027-01-01T22:49:14.025Z",
- "policeAt": "2027-01-01T22:49:14.025Z",
- "trafficAt": "2027-01-01T22:49:14.025Z",
+ "asOf": "2027-01-02T02:57:48.110Z",
+ "policeAt": "2027-01-02T02:57:48.110Z",
+ "trafficAt": "2027-01-02T02:57:48.110Z",
  "reports": [
   {
    "id": "p-hameen-poliisi-pyytaa-yleisolta-havaintoja-forssan-tulipaloon-liityen",
@@ -744,20 +744,6 @@
    "source": "Poliisi",
    "url": "https://poliisi.fi/-/kuolemaan-johtanut-tyotapaturma-haapajarvella",
    "time": "2026-12-21T08:00:00Z",
-   "accuracy": "city",
-   "drone": false
-  },
-  {
-   "id": "p-tullimies-loukkaantui-turun-satamassa-epaillaan-murhan-yritysta",
-   "title": "Tullimies loukkaantui Turun satamassa - epäillään murhan yritystä",
-   "city": "Turku",
-   "lat": 60.4518,
-   "lng": 22.267,
-   "type": "crime",
-   "source": "Poliisi",
-   "url": "https://poliisi.fi/-/tullimies-loukkaantui-turun-satamassa-epaillaan-murhan-yritysta",
-   "time": "2026-12-21T07:55:00.000Z",
-   "body": "<p>Tullimies loukkaantui Turun satamassa - epäillään murhan yritystä</p>",
    "accuracy": "city",
    "drone": false
   },
